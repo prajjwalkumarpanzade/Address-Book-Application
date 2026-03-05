@@ -11,12 +11,16 @@ and can be queried within a given distance of a location.
 
 ### Setup
 
-From the project root (`Demo_Project`):
+From the project root:
 
 1. **Create and activate a virtual environment (Windows / PowerShell)**
 
    ```bash
    python -m venv venv
+   (For Linux)
+   source .\venv\bin\activate
+   
+   (For Windows)
    .\venv\Scripts\activate
    ```
 
